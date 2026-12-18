@@ -1,0 +1,62 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "01 · How genetic search works"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "02 · Why some building blocks survive"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "03 · Implement and measure a genetic algorithm"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "04 · Genetic search in practice"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "05 · Specialized operators and search structures"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "06 · Learning with evolving rule populations"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "07 · Classifier systems in practice"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "08 · Taking stock of evolutionary search"
+  },
+  {
+    "file": "docs/app-a.md",
+    "title": "Appendix A · Counting and uncertainty toolkit"
+  },
+  {
+    "file": "docs/app-b.md",
+    "title": "Appendix B · Porting old examples to a reproducible lab"
+  },
+  {
+    "file": "docs/app-c.md",
+    "title": "Appendix C · A minimal genetic-search implementation blueprint"
+  },
+  {
+    "file": "docs/app-d.md",
+    "title": "Appendix D · A small classifier-system implementation blueprint"
+  },
+  {
+    "file": "docs/app-e.md",
+    "title": "Appendix E · Analyzing bit encodings through fitness partitions"
+  },
+  {
+    "file": "docs/references.md",
+    "title": "Edition and sources"
+  }
+]

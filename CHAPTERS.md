@@ -1,0 +1,17 @@
+# Chapter index
+
+- [Start here](docs/start.md)
+- [01 · How genetic search works](docs/01.md)
+- [02 · Why some building blocks survive](docs/02.md)
+- [03 · Implement and measure a genetic algorithm](docs/03.md)
+- [04 · Genetic search in practice](docs/04.md)
+- [05 · Specialized operators and search structures](docs/05.md)
+- [06 · Learning with evolving rule populations](docs/06.md)
+- [07 · Classifier systems in practice](docs/07.md)
+- [08 · Taking stock of evolutionary search](docs/08.md)
+- [Appendix A · Counting and uncertainty toolkit](docs/app-a.md)
+- [Appendix B · Porting old examples to a reproducible lab](docs/app-b.md)
+- [Appendix C · A minimal genetic-search implementation blueprint](docs/app-c.md)
+- [Appendix D · A small classifier-system implementation blueprint](docs/app-d.md)
+- [Appendix E · Analyzing bit encodings through fitness partitions](docs/app-e.md)
+- [Edition and sources](docs/references.md)
